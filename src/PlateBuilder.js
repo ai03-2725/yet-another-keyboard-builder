@@ -12,6 +12,7 @@ import { SwitchIRocks } from './cutouts/SwitchIRocks'
 import { SwitchFutabaMA } from './cutouts/SwitchFutabaMA'
 
 import { StabilizerMXBasic } from './cutouts/StabilizerMXBasic'
+import { StabilizerMXLarge } from './cutouts/StabilizerMXLarge'
 import { StabilizerMXSmall } from './cutouts/StabilizerMXSmall'
 import { StabilizerMXSpec } from './cutouts/StabilizerMXSpec'
 import { StabilizerAlpsAEK } from './cutouts/StabilizerAlpsAEK'
@@ -72,6 +73,9 @@ export function buildPlate(keysArray, generatorOptions) {
     switch (generatorOptions.stabilizerCutoutType) {
         case "mx-basic":
             stabilizerGenerator = new StabilizerMXBasic();
+            break;
+        case "mx-large":
+            stabilizerGenerator = new StabilizerMXLarge();
             break;
         case "mx-small":
             stabilizerGenerator = new StabilizerMXSmall();

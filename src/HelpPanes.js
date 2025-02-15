@@ -3,7 +3,7 @@ export function DataHelpPane() {
     // _rs: Rotate stabilizers independently of the key (useful for bottom row stabs)
     // _rc: Rotate switch cutouts independently of the key
     // _ss: Shift stabilizers (Mainly for 6U off-center). false = Unshifted (default), true = Shifted
-    // _so: Skip automatic orientation fix 
+    // _so: Skip automatic orientation fix
     //      By default, the plategen will auto-rotate vertically tall switches so that they are treated as wide keys rotated 90deg
     //      Setting _so: true will skip this fix
 
@@ -81,7 +81,7 @@ export function SwitchCutoutPane() {
             <h4>Futaba MA</h4>
             <p>14 x 15 mm</p>
             <p>For Futaba MA mechanical switches.</p>
-            
+
         </div>
     )
 }
@@ -94,6 +94,9 @@ export function OtherCutoutPane() {
             <br />
             <h4>Cherry MX Basic</h4>
             <p>A typical cutout suited for most occasions.</p>
+            <br />
+            <h4>Cherry MX Large</h4>
+            <p>A cutout when you want to support both directions of the stabilizers.</p>
             <br />
             <h4>Cherry MX Tight Fit</h4>
             <p>A smaller cutout that fits tightly around Cherry MX spec stabilizers.<br />
